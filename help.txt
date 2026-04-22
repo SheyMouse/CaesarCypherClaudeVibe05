@@ -1,0 +1,29 @@
+A Caesar Cipher is one of the oldest encryption techniques. It works by shifting every character in a message by a fixed number of places. Version 5 uses two Caesar Shifts applied in sequence, making the encryption significantly harder to crack by eye. Anyone who knows both shifts can reverse the process and read the original message.
+
+[SECTION] 🔒  Encrypting a Message
+1.  Type your message in the MESSAGE box.
+2.  Set Shift 1 using the up/down arrows, or click 🎲 Random to generate one.
+3.  Click ENCRYPT → — Shift 2 is generated automatically, and your scrambled message replaces the text in the box.
+4.  A dialog will appear showing both Shift 1 and Shift 2. Note these down — you will need to share both with your recipient.
+5.  Click Export to save the encrypted message to a text file, or Copy to copy it to your clipboard.
+
+[SECTION] 🔓  Decrypting a Message
+1.  Paste or import the encrypted message into the MESSAGE box. If it was exported by this app, both shifts will be detected and set automatically.
+2.  Otherwise, enter Shift 1 and Shift 2 manually using the spinboxes in the Encryption Keys panel.
+3.  Click ← DECRYPT — the original message replaces the text in the box.
+
+[SECTION] 🔑  The Two Shifts
+Shift 1 is set by you. Use the spinbox arrows to choose a value, or click 🎲 Random to generate one.
+Shift 2 is generated automatically each time you encrypt. It appears in the Encryption Keys panel and in the dialog shown after encrypting.
+To decrypt a message, the recipient must enter the same Shift 1 and Shift 2 that were used when encrypting.
+Both shifts accept any value between -94 and 94, excluding zero.
+[EXAMPLE] Example with Shift 1 = 3, Shift 2 = 17:   A is first shifted to D, then D is shifted to U
+
+[SECTION] 📂  Importing & Exporting
+Export saves your encrypted message as a timestamped text file. Both shifts are embedded as hidden tokens in the file — no numbers are stored openly. The app detects and restores both shifts automatically when the file is imported.
+Import loads a text file into the MESSAGE box. If the file was exported by this app, both shifts are detected and applied automatically.
+Paste also supports automatic shift detection — if you paste a message exported by this app, both shifts will be detected and set.
+
+[SECTION] ✕  Clearing & Starting Over
+Click CLEAR to wipe the MESSAGE box, reset both shifts, and clear the Encryption Keys panel.
+Use ↩ Undo to restore the previous message — up to 10 levels of undo are available.
